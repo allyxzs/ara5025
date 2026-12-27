@@ -1,0 +1,10 @@
+name: ara5025
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Editorial Illustration Planner — Local editorial illustration planner with goals, tasks, deadlines and on-device reminders (ARA 5025, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5025:
+    main: src/main.cr
